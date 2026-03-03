@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1772490799 source:c:\users\elvis\desktop\arthur joojo ewusi\student plannerwith focus timer\main.cpp
+	<iostream>
+	<vector>
+	<string>
+	<fstream>
+	<chrono>
+	<thread>
+
